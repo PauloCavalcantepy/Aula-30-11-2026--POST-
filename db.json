@@ -1,0 +1,16 @@
+{
+    "usuarios":[
+        {
+            "id":"1",
+            "nome": "João",
+            "email": "joao@gmail.com",
+            "senha":"2João5"
+        },
+        {
+            "id": "2",
+            "nome":"Maria",
+            "email": "maria@gmail.com",
+            "senha": "Maria30"
+        }
+    ]
+}
