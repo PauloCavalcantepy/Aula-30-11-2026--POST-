@@ -17,6 +17,18 @@
       "nome": "Paulo",
       "email": "paulo.r.cavalcante@aluno.senai.br",
       "senha": "12345678"
+    },
+    {
+      "id": "kEZ0ECJFZ6o",
+      "nome": "aaaaaaa",
+      "email": "aaaaaa@dvsvs",
+      "senha": " "
+    },
+    {
+      "id": "FdJtolgcKlE",
+      "nome": "ppapapapa",
+      "email": "aaaaaa@gmail.com",
+      "senha": "1234567"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
