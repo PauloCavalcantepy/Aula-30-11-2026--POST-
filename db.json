@@ -29,6 +29,36 @@
       "nome": "ppapapapa",
       "email": "aaaaaa@gmail.com",
       "senha": "1234567"
+    },
+    {
+      "id": "WFHdlgndL60",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "C6pFQBV0QOA",
+      "nome": "",
+      "email": "",
+      "senha": "123456789"
+    },
+    {
+      "id": "cFCzHcnqgmY",
+      "nome": "",
+      "email": "aaaaaa",
+      "senha": "123456789"
+    },
+    {
+      "id": "RJw5w1LZ6Rc",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "_LJbpDwxu34",
+      "nome": "aaaaaaa",
+      "email": "aaaaaa@gmail.com",
+      "senha": "143233"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

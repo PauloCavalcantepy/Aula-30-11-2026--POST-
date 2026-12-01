@@ -19,7 +19,7 @@ async function create(data) {
     let form = document.querySelector("form")
     
     form.addEventListener("submit", async (e) => {
-        e.preventDefault
+        e.preventDefault();
         
         let dados = new FormData(form)
         let sendData = {
@@ -35,10 +35,12 @@ async function create(data) {
             }
             else{
                 alert("Erro!")
+                return
             }
         }
         catch(erro){
-            alert(erro.message)
+            console.log(erro)
+            return
         }
     
     if (await create(sendData)) {
