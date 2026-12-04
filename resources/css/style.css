@@ -5,6 +5,11 @@ body{
     display: grid;
     width: 500px;
 }
+#form2{
+    display: grid;
+    
+    width: 500px;
+}
 button{
     width: 100px;
 }
